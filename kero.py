@@ -1,1 +1,1 @@
-print("kero is awesome")
+print("kero is not awesome")
